@@ -18,12 +18,12 @@ app = Flask(__name__)
 # =============================================================================
 
 PERSONAL_INFO = {
-    'name': 'Your Name',
+    'name': 'Mansi Borane',
     'title': 'Web Developer',
     'bio': 'A passionate developer learning Flask and web development.',
-    'email': 'your.email@example.com',
-    'github': 'https://github.com/yourusername',
-    'linkedin': 'https://linkedin.com/in/yourusername',
+    'email': 'boranemansi@gmail.com',
+    'github': 'https://github.com/mansiborane',
+    'linkedin': 'https://linkedin.com/in/mansiborane',
 }
 
 SKILLS = [
